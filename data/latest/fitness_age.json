@@ -21,15 +21,15 @@
    "priority": 2,
    "stale": false,
    "targetValue": 3,
-   "value": 2.6
+   "value": 2.5
   },
   "vigorousMinutesAvg": {
    "numOfWeeksForIm": 6,
    "stale": false,
-   "value": 162.5
+   "value": 147.5
   }
  },
  "fitnessAge": 31.40079582594817,
- "lastUpdated": "2026-11-26T00:00:00.0",
+ "lastUpdated": "2026-11-29T00:00:00.0",
  "previousFitnessAge": 31.40079582594817
 }

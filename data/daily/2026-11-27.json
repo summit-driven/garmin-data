@@ -79,7 +79,7 @@
   }
  ],
  "date": "2026-11-27",
- "fetched_at": "2026-11-28T09:17:29+00:00",
+ "fetched_at": "2026-11-29T08:46:16+00:00",
  "fitness_age": {
   "achievableFitnessAge": 29.340520234469633,
   "chronologicalAge": 35,
@@ -3389,7 +3389,7 @@
  },
  "intensity_minutes": {
   "calendarDate": "2026-11-27",
-  "dayOfGoalMet": null,
+  "dayOfGoalMet": "Sun",
   "endDayMinutes": 144,
   "endTimestampGMT": "2026-11-27T23:00:00.0",
   "endTimestampLocal": "2026-11-28T00:00:00.0",
@@ -3403,8 +3403,8 @@
   "vigorousMinutes": 0,
   "weekGoal": 150,
   "weeklyModerate": 62,
-  "weeklyTotal": 144,
-  "weeklyVigorous": 41
+  "weeklyTotal": 154,
+  "weeklyVigorous": 46
  },
  "max_metrics": [],
  "respiration": {
