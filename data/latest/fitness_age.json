@@ -13,7 +13,7 @@
   },
   "rhr": {
    "stale": false,
-   "value": 46
+   "value": 47
   },
   "vigorousDaysAvg": {
    "numOfWeeksForIm": 6,
@@ -26,10 +26,10 @@
   "vigorousMinutesAvg": {
    "numOfWeeksForIm": 6,
    "stale": false,
-   "value": 147.8
+   "value": 133.8
   }
  },
- "fitnessAge": 31.40079582594817,
- "lastUpdated": "2026-11-30T00:00:00.0",
+ "fitnessAge": 31.50279428831512,
+ "lastUpdated": "2026-12-01T00:00:00.0",
  "previousFitnessAge": 31.40079582594817
 }
