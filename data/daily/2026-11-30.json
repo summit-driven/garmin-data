@@ -97,7 +97,7 @@
   }
  ],
  "date": "2026-11-30",
- "fetched_at": "2026-12-01T08:30:17+00:00",
+ "fetched_at": "2026-12-02T08:30:09+00:00",
  "fitness_age": {
   "achievableFitnessAge": 29.340520234469633,
   "chronologicalAge": 35,
@@ -3351,8 +3351,8 @@
   "vigorousMinutes": 16,
   "weekGoal": 150,
   "weeklyModerate": 4,
-  "weeklyTotal": 40,
-  "weeklyVigorous": 18
+  "weeklyTotal": 42,
+  "weeklyVigorous": 19
  },
  "max_metrics": [],
  "respiration": {
