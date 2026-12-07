@@ -1,17 +1,17 @@
 {
  "dateWeightList": [],
- "endDate": "2026-12-06",
- "startDate": "2025-12-06",
+ "endDate": "2026-12-07",
+ "startDate": "2025-12-07",
  "totalAverage": {
   "bmi": null,
   "bodyFat": null,
   "bodyWater": null,
   "boneMass": null,
-  "from": 1764979200000,
+  "from": 1765065600000,
   "metabolicAge": null,
   "muscleMass": null,
   "physiqueRating": null,
-  "until": 1796601599999,
+  "until": 1796687999999,
   "visceralFat": null,
   "weight": null
  }
