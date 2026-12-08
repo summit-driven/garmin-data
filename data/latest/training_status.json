@@ -3,19 +3,19 @@
  "mostRecentTrainingLoadBalance": {
   "metricsTrainingLoadBalanceDTOMap": {
    "3417032663": {
-    "calendarDate": "2026-12-07",
+    "calendarDate": "2026-12-08",
     "deviceId": 3417032663,
     "monthlyLoadAerobicHigh": 0.0,
     "monthlyLoadAerobicHighTargetMax": 529,
     "monthlyLoadAerobicHighTargetMin": 266,
-    "monthlyLoadAerobicLow": 311.93112,
+    "monthlyLoadAerobicLow": 200.37762,
     "monthlyLoadAerobicLowTargetMax": 478,
     "monthlyLoadAerobicLowTargetMin": 215,
-    "monthlyLoadAnaerobic": 37.259964,
+    "monthlyLoadAnaerobic": 11.668961,
     "monthlyLoadAnaerobicTargetMax": 262,
     "monthlyLoadAnaerobicTargetMin": 0,
     "primaryTrainingDevice": true,
-    "trainingBalanceFeedbackPhrase": "AEROBIC_HIGH_SHORTAGE"
+    "trainingBalanceFeedbackPhrase": "AEROBIC_LOW_SHORTAGE"
    }
   },
   "recordedDevices": [
@@ -29,20 +29,20 @@
   "userId": 107188880
  },
  "mostRecentTrainingStatus": {
-  "lastPrimarySyncDate": "2026-12-07",
+  "lastPrimarySyncDate": "2026-12-08",
   "latestTrainingStatusData": {
    "3417032663": {
     "acuteTrainingLoadDTO": {
-     "acwrPercent": 12,
+     "acwrPercent": 8,
      "acwrStatus": "LOW",
      "acwrStatusFeedback": "FEEDBACK_1",
-     "dailyAcuteChronicWorkloadRatio": 0.3,
-     "dailyTrainingLoadAcute": 73,
+     "dailyAcuteChronicWorkloadRatio": 0.2,
+     "dailyTrainingLoadAcute": 62,
      "dailyTrainingLoadChronic": 219,
      "maxTrainingLoadChronic": 328.5,
      "minTrainingLoadChronic": 175.20000000000002
     },
-    "calendarDate": "2026-12-07",
+    "calendarDate": "2026-12-08",
     "deviceId": 3417032663,
     "fitnessTrend": 0,
     "fitnessTrendSport": "NONE",
@@ -53,7 +53,7 @@
     "sinceDate": "2026-12-04",
     "sport": null,
     "subSport": null,
-    "timestamp": 1796623302000,
+    "timestamp": 1796703805000,
     "trainingPaused": false,
     "trainingStatus": 5,
     "trainingStatusFeedbackPhrase": "RECOVERY_1",
@@ -77,19 +77,19 @@
   "heatAltitudeAcclimation": {
    "acclimationPercentage": 0,
    "altitudeAcclimation": 0,
-   "altitudeAcclimationDate": "2026-12-06",
-   "altitudeAcclimationLocalTimestamp": "2026-12-07T00:02:15.0",
+   "altitudeAcclimationDate": "2026-12-07",
+   "altitudeAcclimationLocalTimestamp": "2026-12-08T00:02:15.0",
    "altitudeTrend": null,
-   "calendarDate": "2026-12-07",
+   "calendarDate": "2026-12-08",
    "currentAltitude": 0,
-   "heatAcclimationDate": "2026-12-06",
+   "heatAcclimationDate": "2026-12-07",
    "heatAcclimationPercentage": 0,
    "heatTrend": null,
    "previousAcclimationPercentage": 0,
    "previousAltitude": 0,
    "previousAltitudeAcclimation": 0,
-   "previousAltitudeAcclimationDate": "2026-12-06",
-   "previousHeatAcclimationDate": "2026-12-06",
+   "previousAltitudeAcclimationDate": "2026-12-07",
+   "previousHeatAcclimationDate": "2026-12-07",
    "previousHeatAcclimationPercentage": 0
   },
   "userId": 107188880
