@@ -1,12 +1,12 @@
 {
  "metricsTrainingLoadBalanceDTOMap": {
   "3417032663": {
-   "calendarDate": "2026-12-08",
+   "calendarDate": "2026-12-09",
    "deviceId": 3417032663,
    "monthlyLoadAerobicHigh": 0.0,
    "monthlyLoadAerobicHighTargetMax": 529,
    "monthlyLoadAerobicHighTargetMin": 266,
-   "monthlyLoadAerobicLow": 200.37762,
+   "monthlyLoadAerobicLow": 185.33887,
    "monthlyLoadAerobicLowTargetMax": 478,
    "monthlyLoadAerobicLowTargetMin": 215,
    "monthlyLoadAnaerobic": 11.668961,
